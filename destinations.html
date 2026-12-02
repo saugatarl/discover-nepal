@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Discover Nepal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flags"></div>
+    <nav>
+        <a href="index.html" class="logo">Discover<span>Nepal</span></a>
+        <button id="menu-btn">&#9776;</button>
+        <ul id="menu-list">
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="destinations.html" class="active">Destinations</a></li>
+            <li><a href="about.html" >About</a></li>
+            <li><a href="contact.html" >Contact</a></li>
+            <li><button id="theme-btn">Dark mode</button></li>
+        </ul>
+    </nav>
+    <div class="page-head">
+        <h1>Destinations</h1>
+        <p>Search by name or filter by the kind of trip you want.</p>
+    </div>
+
+    <section>
+        <div class="filters">
+            <input type="text" id="search" placeholder="Search a destination, for example Pokhara">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="mountain">Mountain</button>
+            <button class="filter-btn" data-category="culture">Culture</button>
+            <button class="filter-btn" data-category="wildlife">Wildlife</button>
+        </div>
+        <div class="grid" id="grid"></div>
+    </section>
+
+    <div class="modal" id="modal">
+        <div class="modal-box">
+            <span class="close" id="close-btn">&times;</span>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+    <footer>
+        <p><strong>Discover Nepal</strong> - A semester project made with HTML, CSS and JavaScript</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Discover Nepal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flags"></div>
+    <nav>
+        <a href="index.html" class="logo">Discover<span>Nepal</span></a>
+        <button id="menu-btn">&#9776;</button>
+        <ul id="menu-list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html" >Destinations</a></li>
+            <li><a href="about.html" >About</a></li>
+            <li><a href="contact.html" >Contact</a></li>
+            <li><button id="theme-btn">Dark mode</button></li>
+        </ul>
+    </nav>
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Eight of the world's ten highest peaks. One small country.</h1>
+            <p>From the temples of Kathmandu to the jungles of Chitwan, find your next place to visit in Nepal.</p>
+            <a href="destinations.html" class="btn">Explore destinations</a>
+        </div>
+    </header>
+
+    <section>
+        <div class="intro">
+            <div>
+                <h3>Mountains</h3>
+                <p>Trek beneath Everest, Annapurna and Manaslu.</p>
+            </div>
+            <div>
+                <h3>Culture</h3>
+                <p>Visit the birthplace of Buddha and ancient royal cities.</p>
+            </div>
+            <div>
+                <h3>Wildlife</h3>
+                <p>Spot rhinos and tigers in protected national parks.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="title">Featured destinations</h2>
+        <p class="sub">Click any card to see the best time to visit and the main highlights.</p>
+        <div class="grid" id="featured"></div>
+    </section>
+
+    <div class="modal" id="modal">
+        <div class="modal-box">
+            <span class="close" id="close-btn">&times;</span>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+    <footer>
+        <p><strong>Discover Nepal</strong> - A semester project made with HTML, CSS and JavaScript</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
